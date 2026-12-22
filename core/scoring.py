@@ -168,27 +168,43 @@ def score_recency(published_at: Optional[str]) -> Tuple[float, int]:
     return 0.2, days
 
 
-# ── Relevance gate ─────────────────────────────────────────────────
-# Drop jobs with NO meaningful signal to this seeker. A chemistry-seeker
-# shouldn't see mechanical jobs; filter noise out before ranking.
-RELEVANCE_MIN_SKILLS = 25      # at least some overlap
-RELEVANCE_MIN_SEMANTIC = 55    # real semantic similarity
-RELEVANCE_MIN_TITLE = 35       # title token overlap
-RELEVANCE_MIN_OVERALL = 32     # catch-all floor
+# ── Relevance gate (Naukri/LinkedIn-tight) ─────────────────────────
+# A job surfaces only if the seeker has a concrete lexical signal of
+# relevance — pure semantic/location proximity isn't enough, because
+# embeddings alone can mis-cluster PM/App-Dev into a frontend engineer's
+# feed. We require EITHER:
+#   • a strong skill overlap (seeker genuinely has what the JD needs), OR
+#   • a strong title overlap (the role name actually matches)
+# PLUS the composite score must clear a hard floor.
+RELEVANCE_MIN_SKILLS = 30        # at least ~1-in-3 required skills match
+RELEVANCE_MIN_TITLE = 40         # title words actually overlap
+RELEVANCE_STRONG_SKILLS = 60     # overrides even weak title
+RELEVANCE_STRONG_TITLE = 70      # overrides even zero skills (e.g. Dev → Developer)
+RELEVANCE_MIN_OVERALL = 40       # composite floor
 
 
 def is_relevant(match: dict) -> bool:
-    """True if the job has at least one strong signal of relevance to the seeker."""
+    """True if the job has a concrete signal of relevance to the seeker."""
     b = match.get("breakdown", {})
     skills = (b.get("skills") or {}).get("score", 0)
-    semantic = (b.get("semantic") or {}).get("score", 0)
     title = (b.get("title") or {}).get("score", 0)
-    return (
-        skills >= RELEVANCE_MIN_SKILLS
-        or semantic >= RELEVANCE_MIN_SEMANTIC
-        or title >= RELEVANCE_MIN_TITLE
-        or match.get("match_percent", 0) >= RELEVANCE_MIN_OVERALL
-    )
+    overall = match.get("match_percent", 0)
+
+    # Must clear overall floor
+    if overall < RELEVANCE_MIN_OVERALL:
+        return False
+
+    # Either a very strong single signal, or decent-of-both
+    if skills >= RELEVANCE_STRONG_SKILLS:
+        return True
+    if title >= RELEVANCE_STRONG_TITLE:
+        return True
+    if skills >= RELEVANCE_MIN_SKILLS and title >= RELEVANCE_MIN_TITLE:
+        return True
+    # Decent skills alone (seeker has what the JD lists, even if title differs)
+    if skills >= 45:
+        return True
+    return False
 
 
 # ── Composite ──────────────────────────────────────────────────────
