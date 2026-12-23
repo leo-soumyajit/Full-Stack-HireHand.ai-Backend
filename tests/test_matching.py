@@ -171,3 +171,13 @@ def test_location_wording_and_city_match():
     assert reason("Bangalore", "Bengaluru, India")["score"] == 100
     assert reason("Haldia", "Any")["reason"] == "No fixed location"
     assert reason("Haldia", "Remote (India)")["reason"] == "Remote role"
+
+
+@pytest.mark.parametrize("word, text, hit", [
+    ("java", "JavaScript and React", False), ("java", "Java 11+ (core)", True), ("front", "Senior Frontend Engineer", True),
+    ("c", "CSS and C++", False), ("c++", "Java, Python, or C++.", True), ("react", "React.js", True),
+])
+def test_board_search(word, text, hit):
+    pytest.importorskip("motor")
+    from routers.jobs_public import _word_pattern
+    assert bool(re.search(_word_pattern(word), text, re.I)) == hit

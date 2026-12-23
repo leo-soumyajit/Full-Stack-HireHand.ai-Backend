@@ -11,9 +11,17 @@ import re
 
 from database import positions_collection, user_collection, applications_collection
 from core.scoring import job_key_skills
+from core.skills import is_known_skill
 from models.job_seeker import JobPublicResponse
 
 router = APIRouter()
+
+
+def _word_pattern(word: str) -> str:
+    """Match from the start of a word, so "front" finds "Frontend". A skill name
+    must match in full, so "java" doesn't find "JavaScript"."""
+    end = r"($|[^\w+#])" if is_known_skill(word) else ""
+    return rf"(^|\W){re.escape(word)}{end}"
 
 
 async def _company_map(user_ids: List[str]) -> dict:
@@ -87,7 +95,7 @@ async def list_public_jobs(
         owners = [str(u["_id"]) async for u in user_collection.find(
             {"company_name": {"$regex": re.escape(q.strip()), "$options": "i"}}, {"_id": 1})]
         every_word = [{"$or": [
-            {f: {"$regex": rf"(^|\W){re.escape(w)}", "$options": "i"}} for f in ("title", "jd.skills")
+            {f: {"$regex": _word_pattern(w), "$options": "i"}} for f in ("title", "jd.skills")
         ]} for w in words]
         query["$or"] = [{"$and": every_word}, {"user_id": {"$in": owners}}]
     if location:

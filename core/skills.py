@@ -291,6 +291,10 @@ def canonical_skill(entry: str) -> Tuple[str, ...]:
     return find_skills(clean_text(entry))
 
 
+def is_known_skill(word: str) -> bool:
+    return clean_text(word).lower() in _ALIAS
+
+
 def expand_skills(skills) -> Set[str]:
     """Add everything implied by the given canonical skills."""
     out, stack = set(), list(skills)
