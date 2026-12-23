@@ -15,7 +15,10 @@ async def extract_profile_from_resume(resume_text: str) -> dict:
     system_prompt = (
         "You are an elite resume parser. Extract a clean, structured candidate "
         "profile from the resume text. Return ONLY valid JSON, no markdown, no commentary. "
-        "Infer total_experience_years as a number from the work history. "
+        "total_experience_years counts only paid work and internships, as a decimal (6 months = 0.5). "
+        "Never count years of study, school dates or personal projects; a student with no jobs has 0. "
+        "For headline and current_role, use the title they hold; if they have none, set headline to the "
+        "role their skills point to (e.g. 'Java Developer') and current_role to null. "
         "Normalize skills to concise canonical names (e.g. 'React', 'Node.js', 'Python'). "
         "If a field is unknown, use null or an empty list."
     )

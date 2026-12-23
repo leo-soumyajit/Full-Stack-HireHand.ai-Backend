@@ -5,13 +5,13 @@ Primary: Google Gemini embedding API (remote → no local ML model, so it is
 safe on small EC2 instances where ONNX/sentence-transformers OOM).
 Set EMBEDDING_API_KEY (a fresh Google AI Studio key) to enable it.
 
-Everything degrades gracefully: if embeddings are unavailable, callers fall
-back to structured skill/keyword matching (see skill_overlap).
+Embeddings only refine the ranking. If they are unavailable, matching works
+from skills and roles alone (see core/scoring.py).
 """
 import os
 import math
 import httpx
-from typing import Optional, List, Tuple
+from typing import Optional, List
 
 EMBEDDING_API_KEY = (
     os.getenv("EMBEDDING_API_KEY")
@@ -110,23 +110,3 @@ def job_to_text(job: dict, jd: dict) -> str:
         if vals:
             parts.append(f"{key.capitalize()}: " + ", ".join(map(str, vals)))
     return "\n".join(parts).strip()
-
-
-# ── Structured skill matching (fallback + signal) ───────────────────
-def _norm(s: str) -> str:
-    return "".join(ch for ch in str(s).lower().strip() if ch.isalnum() or ch == "+" or ch == "#")
-
-
-def skill_overlap(seeker_skills: List[str], job_skills: List[str]) -> Tuple[List[str], List[str], float]:
-    """Return (matched_job_skills, missing_job_skills, coverage_ratio)."""
-    job_skills = [s for s in (job_skills or []) if s]
-    if not job_skills:
-        return [], [], 0.0
-    seeker_norm = {_norm(s) for s in (seeker_skills or []) if s}
-    matched, missing = [], []
-    for js in job_skills:
-        jn = _norm(js)
-        hit = jn in seeker_norm or any(jn and (jn in sn or sn in jn) for sn in seeker_norm)
-        (matched if hit else missing).append(js)
-    ratio = len(matched) / len(job_skills) if job_skills else 0.0
-    return matched, missing, ratio

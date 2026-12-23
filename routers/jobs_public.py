@@ -10,6 +10,7 @@ from typing import Optional, List
 import re
 
 from database import positions_collection, user_collection, applications_collection
+from core.scoring import job_key_skills
 from models.job_seeker import JobPublicResponse
 
 router = APIRouter()
@@ -53,7 +54,7 @@ def _to_public(pos: dict, company: dict, applicants: int) -> JobPublicResponse:
     jd = pos.get("jd") or {}
     return JobPublicResponse(
         id=str(pos["_id"]),
-        title=pos.get("title", ""),
+        title=re.sub(r"\b(\w+)( \1\b)+", r"\1", " ".join(pos.get("title", "").split()), flags=re.I),
         company_name=(company or {}).get("company_name"),
         company_logo=(company or {}).get("company_logo"),
         location=pos.get("location", "Remote"),
@@ -63,6 +64,7 @@ def _to_public(pos: dict, company: dict, applicants: int) -> JobPublicResponse:
         purpose=jd.get("purpose", ""),
         responsibilities=jd.get("responsibilities", []),
         skills=jd.get("skills", []),
+        key_skills=job_key_skills(pos),
         education=jd.get("education", []),
         experience=jd.get("experience", []),
         published_at=pos.get("published_at"),
@@ -73,15 +75,21 @@ def _to_public(pos: dict, company: dict, applicants: int) -> JobPublicResponse:
 @router.get("", response_model=List[JobPublicResponse])
 @router.get("/", response_model=List[JobPublicResponse])
 async def list_public_jobs(
-    q: Optional[str] = Query(None, description="search in title"),
+    q: Optional[str] = Query(None, description="search in title, skills and company"),
     location: Optional[str] = None,
     level: Optional[str] = None,
     limit: int = Query(50, le=100),
     skip: int = 0,
 ):
     query: dict = {"is_published": True, "status": "Active"}
-    if q:
-        query["title"] = {"$regex": re.escape(q), "$options": "i"}
+    words = (q or "").split()[:6]
+    if words:
+        owners = [str(u["_id"]) async for u in user_collection.find(
+            {"company_name": {"$regex": re.escape(q.strip()), "$options": "i"}}, {"_id": 1})]
+        every_word = [{"$or": [
+            {f: {"$regex": rf"(^|\W){re.escape(w)}", "$options": "i"}} for f in ("title", "jd.skills")
+        ]} for w in words]
+        query["$or"] = [{"$and": every_word}, {"user_id": {"$in": owners}}]
     if location:
         query["location"] = {"$regex": re.escape(location), "$options": "i"}
     if level:

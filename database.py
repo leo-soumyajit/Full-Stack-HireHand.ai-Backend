@@ -1,5 +1,6 @@
 from motor.motor_asyncio import AsyncIOMotorClient
 import os
+from datetime import datetime, timezone
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -101,6 +102,16 @@ async def init_db():
     )
     if migrated_schedules.modified_count > 0 or migrated_analyses.modified_count > 0:
         print(f"📦 Migration: backfilled interview_round=1 → {migrated_schedules.modified_count} schedules, {migrated_analyses.modified_count} analyses")
+
+    # Jobs that got a JD before saving one started publishing it. HR's explicit
+    # unpublish is stored as False, so those are left alone.
+    now = datetime.now(timezone.utc).isoformat()
+    published = await positions_collection.update_many(
+        {"is_published": None, "status": "Active", "jd": {"$ne": None}},
+        {"$set": {"is_published": True, "published_at": now}},
+    )
+    if published.modified_count:
+        print(f"📦 Migration: published {published.modified_count} open positions that already had a JD")
 
     # ── RBAC Migration: backfill role + org_id for existing users ──
     await user_collection.create_index("org_id")

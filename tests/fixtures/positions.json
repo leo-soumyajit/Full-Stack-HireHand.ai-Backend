@@ -1,0 +1,1164 @@
+[
+ {
+  "id": "69b3008cc42e8c0fa2b43169",
+  "title": "Senior Product Manager",
+  "level": "Senior",
+  "years_of_experience": null,
+  "location": "Kolkata",
+  "business_unit": "Product",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "The Senior Product Manager will play a pivotal role in shaping and executing product strategy within our Kolkata office. This strategic leadership position requires a visionary thinker capable of aligning product initiatives with broader business objectives. The incumbent will leverage deep market insights and customer feedback to drive innovation and enhance user experiences. Ultimately, this role is crucial in ensuring that our product offerings not only meet market demands but also exceed customer expectations, thereby driving company growth and brand loyalty.",
+   "education": [
+    "Master's degree in Business Administration (MBA) or related field from a reputable institution.",
+    "Bachelor's degree in Computer Science, Engineering, or related discipline.",
+    "Product Management certification from recognized institutions like Pragmatic Institute or General Assembly is preferred.",
+    "Relevant Agile and Scrum certifications will be an added advantage."
+   ],
+   "experience": [
+    "Minimum 7 years of experience in product management, preferably in a tech-focused or high-growth environment.",
+    "Demonstrated experience in leading cross-functional teams to deliver high-quality products on time and within budget.",
+    "Proven track record of utilizing data analysis to drive product decisions and improvements.",
+    "Experience in conducting market research and user interviews to inform product development and enhancement.",
+    "Strong understanding of product lifecycle and various Agile methodologies, with hands-on experience in implementing them.",
+    "Ability to work collaboratively with engineering, marketing, and design teams to drive product vision and execution."
+   ],
+   "responsibilities": [
+    "Lead the product strategy and roadmap for the assigned portfolio, aligning it with both customer needs and business objectives.",
+    "Engage with stakeholders across the organization to gather and prioritize requirements, ensuring all product initiatives support strategic goals.",
+    "Develop and maintain comprehensive product documentation including product requirements, user stories, and feature specifications.",
+    "Conduct rigorous market analysis to identify trends, competitive landscape, and emerging technologies relevant to product offerings.",
+    "Utilize analytics tools to measure product performance, iterate on features, and optimize user experience continuously.",
+    "Champion the voice of the customer by integrating user feedback into the product development process, ensuring customer satisfaction.",
+    "Facilitate regular meetings with engineering and design teams to track project status, address roadblocks, and adjust timelines.",
+    "Mentor junior product managers, providing guidance on best practices and facilitating their professional development."
+   ],
+   "skills": [
+    "Strong analytical and quantitative skills for data-driven decision-making.",
+    "Excellent verbal and written communication skills, with the ability to present ideas clearly and persuasively.",
+    "Proficiency in product management tools such as Jira, Trello, or Airtable.",
+    "Experience with A/B testing and user experience research methodologies.",
+    "Strong leadership and organizational skills, capable of managing multiple priorities in a fast-paced environment.",
+    "Ability to understand and articulate complex technical concepts to non-technical stakeholders.",
+    "Familiarity with user interface and experience design principles.",
+    "Deep knowledge of Agile methodologies and frameworks.",
+    "Strong networking and negotiation skills to work effectively with diverse teams and stakeholders.",
+    "Emotional intelligence and strong interpersonal skills to build effective working relationships."
+   ]
+  }
+ },
+ {
+  "id": "69c1127c7c34967b8d9d0e78",
+  "title": "Junior DevOps Engineer",
+  "level": "Junior",
+  "years_of_experience": null,
+  "location": "Kolkata",
+  "business_unit": "Engineering",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "The Junior DevOps Engineer will play a pivotal role in bridging the gap between software development and IT operations, fostering a culture of collaboration and continuous improvement. This role is essential in enhancing our infrastructure, thereby supporting the scalability and efficiency of our applications. By implementing best practices in DevOps, the engineer will contribute to the optimization of deployment processes and enhance system reliability. Ultimately, the mission of this position is to support the team's objectives while promoting agile methodologies and innovation within our engineering department.",
+   "education": [
+    "Bachelor's degree in Computer Science, Information Technology, or a related field.",
+    "Relevant certifications such as AWS Certified Solutions Architect, Microsoft Azure Fundamentals, or Docker Certified Associate are preferred.",
+    "Completion of coursework related to software development, systems architecture, or cloud computing is advantageous.",
+    "Participation in relevant workshops or additional training in DevOps practices and technologies is a plus."
+   ],
+   "experience": [
+    "Demonstrated experience or internships in software development, system administration, or DevOps tooling within a collaborative team environment.",
+    "Hands-on knowledge of cloud platforms (AWS, Azure, or Google Cloud) and experience in deploying applications in cloud infrastructure.",
+    "Familiarity with CI/CD tools such as Jenkins, CircleCI, or GitLab CI to automate build and deployment processes.",
+    "Understanding of containerization technologies, specifically Docker and Kubernetes, for application deployment and scaling.",
+    "Experience with scripting languages such as Python, Bash, or Ruby for automation and orchestration tasks.",
+    "Exposure to monitoring and logging tools like Prometheus, Grafana, or ELK stack to ensure system performance and reliability."
+   ],
+   "responsibilities": [
+    "Assist in the design, implementation, and maintenance of infrastructure as code to enable automated provisioning and management of systems.",
+    "Collaborate with development teams to streamline the code release process, ensuring efficient deployment practices.",
+    "Monitor system performance and troubleshoot issues to enhance uptime and reliability, reporting findings and recommendations to senior engineers.",
+    "Engage in continuous integration and delivery (CI/CD) practices, employing tools to optimize build, test, and deployment pipelines.",
+    "Participate in the development of operational documentation and contribute to knowledge-sharing within the engineering team.",
+    "Support incident response and disaster recovery initiatives, ensuring a robust backup and restoration strategy is in place.",
+    "Implement security best practices in deployments, ensuring compliance with organizational and industry standards.",
+    "Contribute insights and innovative ideas to improve existing workflows and practices within the DevOps function."
+   ],
+   "skills": [
+    "Proficient in Linux/Unix system administration.",
+    "Strong understanding of networking concepts and protocols.",
+    "Experience with version control systems, particularly Git.",
+    "Knowledge of configuration management tools such as Ansible, Chef, or Puppet.",
+    "Familiarity with Agile methodologies and software development life cycles.",
+    "Excellent problem-solving abilities and the capacity to work under pressure.",
+    "Strong verbal and written communication skills for effective collaboration.",
+    "Ability to adapt to new technologies and willingness to continuously learn.",
+    "Detail-oriented with a focus on quality and best practices.",
+    "Demonstrated ability to work within a diverse and inclusive team environment."
+   ]
+  }
+ },
+ {
+  "id": "69cae6196a4eb8bd463e098c",
+  "title": "Junior Full Stack Engineer",
+  "level": "Junior",
+  "years_of_experience": null,
+  "location": "Kolkata",
+  "business_unit": "Engineering",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "The Junior Full Stack Engineer will play a crucial role in our Engineering team in Kolkata, contributing to the development and maintenance of our dynamic web applications. This position is ideal for individuals seeking to grow their technical skills in both front-end and back-end development within a collaborative environment. The engineer will work closely with cross-functional teams to deliver high-quality software solutions that enhance user experiences. We are looking for a proactive team player who thrives in a fast-paced setting and is eager to tackle challenges with innovative solutions.",
+   "education": [
+    "Bachelor's degree in Computer Science, Software Engineering, or a related field.",
+    "Certifications in Full Stack Development or relevant programming languages.",
+    "Completed coursework in data structures, algorithms, and software design principles.",
+    "Demonstrated knowledge of web development frameworks and tools is a plus."
+   ],
+   "experience": [
+    "1-2 years of experience in web development with a solid understanding of both front-end and back-end technologies.",
+    "Involvement in developing and maintaining web applications using JavaScript, HTML, CSS, and frameworks such as React or Angular.",
+    "Experience with server-side languages such as Node.js, Python, Ruby, or Java.",
+    "Familiarity with database management systems like MySQL, PostgreSQL, or MongoDB.",
+    "Exposure to RESTful APIs and the integration of third-party services.",
+    "Understanding of version control systems, particularly Git, and agile development methodologies."
+   ],
+   "responsibilities": [
+    "Collaborate with product managers and designers to define feature requirements and translate them into technical specifications.",
+    "Design, develop, and maintain scalable and efficient web applications that meet customer needs.",
+    "Participate in code reviews to maintain high code quality and ensure best practices are followed.",
+    "Troubleshoot and debug applications to enhance performance and user experience.",
+    "Implement responsive design principles to ensure applications function seamlessly across devices.",
+    "Contribute to the development of technical documentation for systems and applications.",
+    "Stay updated on emerging technologies and industry trends to bring innovative ideas to the team.",
+    "Engage in regular team meetings to communicate progress and challenges, fostering an open and collaborative atmosphere."
+   ],
+   "skills": [
+    "Proficient in HTML, CSS, and JavaScript frameworks such as React, Angular, or Vue.js.",
+    "Strong understanding of server-side programming languages like Node.js or Python.",
+    "Knowledge of database technologies such as MySQL, PostgreSQL, or MongoDB.",
+    "Familiarity with version control systems, particularly Git.",
+    "Basic understanding of web security principles and responsive design techniques.",
+    "Effective communication skills for clear interaction with team members and stakeholders.",
+    "Strong problem-solving abilities and analytical skills.",
+    "Self-motivated with a desire to learn new technologies and continuously improve skill sets.",
+    "Ability to work collaboratively in a team-oriented environment.",
+    "Agile development methodologies experience is preferred."
+   ]
+  }
+ },
+ {
+  "id": "69cd80008276f4a67d3be0fe",
+  "title": "Junior Backend Engineer",
+  "level": "Junior",
+  "years_of_experience": null,
+  "location": "Kolkata",
+  "business_unit": "Engineering",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "We are seeking a highly motivated and intellectually curious Junior Backend Engineer to join our distinguished Engineering team in Kolkata. This is a unique opportunity to contribute to the core infrastructure of our globally recognized platform, working alongside some of the industry's most brilliant minds. You will be instrumental in designing, developing, and maintaining the robust, scalable, and high-performance services that power our user experiences. In this role, you will be immersed in a culture of technical excellence and continuous learning, receiving mentorship to accelerate your growth into a world-class engineer. If you are passionate about solving complex computational problems and building systems that operate at a massive scale, we invite you to embark on this challenging and rewarding journey with us.",
+   "education": [
+    "Bachelor of Science (B.S.) or Master of Science (M.S.) in Computer Science, Software Engineering, Information Technology, or a closely related technical discipline from a premier institution.",
+    "Demonstrated excellence in academic coursework, with a strong foundation in Data Structures, Algorithms, Operating Systems, and Computer Networks.",
+    "Proven understanding of software development principles, including object-oriented design, design patterns, and distributed systems concepts.",
+    "Active participation in coding competitions, open-source projects, or personal technical projects that showcase a passion for software engineering and problem-solving."
+   ],
+   "experience": [
+    "0-2 years of professional or internship experience in backend software development, utilizing languages such as Java, Python, Go, or C++.",
+    "Demonstrable experience building and consuming RESTful APIs and a solid understanding of web service architecture and protocols (HTTP, TCP/IP).",
+    "Hands-on experience with relational (e.g., PostgreSQL, MySQL) and/or NoSQL (e.g., MongoDB, Cassandra) database systems, including data modeling and query optimization.",
+    "Familiarity with version control systems, particularly Git, and experience with collaborative development workflows such as pull requests and code reviews.",
+    "Exposure to cloud computing platforms (e.g., AWS, GCP, Azure) and containerization technologies (e.g., Docker, Kubernetes) through academic projects or internships.",
+    "Proven ability to write clean, maintainable, and well-tested code, with an understanding of unit testing and integration testing frameworks.",
+    "Experience analyzing and debugging complex software systems to identify and resolve performance bottlenecks and production issues.",
+    "Participation in the full software development lifecycle (SDLC), from requirements gathering and design to deployment and maintenance, in an academic or professional setting."
+   ],
+   "responsibilities": [
+    "Design, develop, and deploy robust, scalable, and high-performance backend services and APIs that form the foundation of our product ecosystem.",
+    "Collaborate closely with senior engineers, product managers, and designers to translate complex product requirements into elegant and efficient technical solutions.",
+    "Write clean, well-documented, and rigorously tested code, adhering to our high standards for quality and maintainability.",
+    "Participate actively in code reviews, providing and receiving constructive feedback to elevate the quality of our collective codebase.",
+    "Contribute to the entire software lifecycle, including system design, implementation, testing, deployment, and ongoing operational support.",
+    "Diagnose, troubleshoot, and resolve complex software defects and production issues in a timely and systematic manner.",
+    "Develop and maintain comprehensive technical documentation for the systems and services you build.",
+    "Engage in continuous learning and professional development to stay abreast of new technologies, industry trends, and best practices in backend engineering.",
+    "Assist in the optimization of applications for maximum speed, scalability, and reliability under high-load conditions.",
+    "Implement and monitor robust security and data protection measures in all developed services."
+   ],
+   "skills": [
+    "Proficiency in at least one modern backend programming language (e.g., Java, Go, Python, C++)",
+    "Exceptional analytical and problem-solving abilities",
+    "Strong, fundamental understanding of Data Structures and Algorithms",
+    "Knowledge of RESTful API design principles and implementation",
+    "Experience with both SQL and NoSQL database technologies",
+    "Familiarity with Git and collaborative version control workflows",
+    "Strong verbal and written communication skills",
+    "Understanding of cloud computing concepts (AWS, GCP, or Azure)",
+    "High degree of intellectual curiosity and a passion for continuous learning",
+    "Knowledge of containerization technologies (Docker, Kubernetes)",
+    "Ability to work effectively in a collaborative, team-oriented environment",
+    "Experience with Linux/Unix operating systems and shell scripting"
+   ]
+  }
+ },
+ {
+  "id": "69ce4e8ad501d9a4a1096c21",
+  "title": "Junior Frontend developer",
+  "level": "Junior",
+  "years_of_experience": null,
+  "location": "Kolkata",
+  "business_unit": "Engineering ",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "The Junior Frontend Developer role is a pivotal entry-level position within our Engineering department located in Kolkata, aimed at enhancing the user experience of our digital platforms. This individual will contribute to the design, development, and maintenance of responsive web applications that meet the evolving needs of our users. The successful candidate will collaborate closely with senior developers and UX/UI designers to bring innovative ideas to life, ensuring adherence to best practices in coding and design. This position is an excellent opportunity for individuals seeking to grow their technical expertise and contribute to meaningful projects in a dynamic environment.",
+   "education": [
+    "Bachelor's degree in Computer Science, Software Engineering, or a related field.",
+    "Formal coursework in web development technologies including HTML, CSS, and JavaScript.",
+    "Understanding of responsive design principles and cross-browser compatibility.",
+    "Participation in coding bootcamps or relevant online courses is a plus."
+   ],
+   "experience": [
+    "Hands-on experience in developing responsive web applications using HTML, CSS, and JavaScript, whether through formal employment, internships, or academic projects.",
+    "Familiarity with frontend frameworks such as React, Angular, or Vue.js is highly desirable.",
+    "Demonstrated ability to troubleshoot and debug web applications effectively.",
+    "Experience with version control systems such as Git, including collaborative workflows.",
+    "Exposure to working in Agile development environments, emphasizing iterative design and development.",
+    "Portfolio showcasing previous projects, contributions, or coding samples that illustrate frontend development skills."
+   ],
+   "responsibilities": [
+    "Assist in the design and development of user-friendly web applications that meet project specifications and deadlines.",
+    "Collaborate with cross-functional teams, including designers and backend developers, to create seamless and efficient application integrations.",
+    "Implement responsive design principles to ensure optimal viewing experiences across a variety of devices and screen sizes.",
+    "Conduct testing and quality assurance on frontend components, promptly resolving identified issues.",
+    "Contribute to maintaining and improving existing web applications by applying best practices in coding and user experience.",
+    "Participate in code reviews, providing constructive feedback and adhering to team coding standards.",
+    "Stay up-to-date with the latest frontend technologies and industry trends to continuously improve development methodologies.",
+    "Document processes, code changes, and new features to maintain clear communication within the team."
+   ],
+   "skills": [
+    "Proficiency in HTML, CSS, and JavaScript.",
+    "Basic understanding of frontend frameworks such as React, Angular, or Vue.js.",
+    "Familiarity with responsive and mobile-first design principles.",
+    "Knowledge of version control systems, specifically Git.",
+    "Strong problem-solving abilities and attention to detail.",
+    "Ability to communicate technical concepts effectively to non-technical stakeholders.",
+    "Team-oriented mindset with a collaborative approach to project work.",
+    "Willingness to learn and adapt to new technologies and tools.",
+    "Basic understanding of performance optimization techniques for web applications.",
+    "Familiarity with RESTful APIs and asynchronous request handling."
+   ]
+  }
+ },
+ {
+  "id": "69ceb598064e1808caf30b07",
+  "title": "Mid Backend Engineer",
+  "level": "Mid",
+  "years_of_experience": null,
+  "location": "Kolkata",
+  "business_unit": "Engineering",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "We are seeking a driven and detail-oriented Mid Backend Engineer to join our innovative Engineering department in Kolkata. This role is essential for designing, developing, and maintaining the backend infrastructure that powers our applications and services. By leveraging the latest technologies, you will help enhance system performance, scalability, and reliability. The ideal candidate will thrive in a collaborative environment and possess a strong passion for backend engineering excellence.",
+   "education": [
+    "Bachelor's degree in Computer Science, Software Engineering, or a related field.",
+    "Master's degree or equivalent experience in software development is a plus.",
+    "Relevant certifications in backend technologies or cloud services are highly desirable.",
+    "Courses or training in Agile methodologies and best coding practices."
+   ],
+   "experience": [
+    "5-8 years of professional experience in backend development, specifically in building scalable web applications with a strong focus on performance and reliability.",
+    "Proficiency in server-side languages such as Java, Python, Node.js, or Go, with a proven track record of deploying high-quality production code.",
+    "Extensive experience working with relational and non-relational databases such as MySQL, PostgreSQL, MongoDB, or Cassandra, including intricate database design and performance tuning.",
+    "Demonstrated expertise in designing and implementing RESTful APIs, with a strong emphasis on usability and documentation.",
+    "Familiarity with cloud platforms such as AWS, Azure, or Google Cloud, including services like EC2, S3, and Lambda, with a focus on optimizing cloud resource management.",
+    "Strong background in writing unit tests and using version control systems such as Git, ensuring code quality and collaboration across teams."
+   ],
+   "responsibilities": [
+    "Design, develop, and enhance the backend architecture to support various applications and services, ensuring high availability and reliability of systems.",
+    "Collaborate with cross-functional teams to refine feature requirements and ensure a smooth integration of backend services with the front end.",
+    "Monitor system performance and optimize database queries for efficiency and speed, proactively identifying bottlenecks.",
+    "Implement security and data protection measures to safeguard user information and application integrity, adhering to industry standards.",
+    "Troubleshoot and resolve issues reported by front-end teams or end-users in a timely manner, enhancing user satisfaction and experience.",
+    "Conduct code reviews and provide mentorship to junior developers, promoting best practices and knowledge sharing throughout the team.",
+    "Stay updated with emerging technologies and industry trends to apply them strategically in backend development, fostering innovation.",
+    "Participate in Agile ceremonies such as sprint planning, stand-ups, and retrospectives, contributing to team goals and performance enhancements.",
+    "Lead initiatives to improve backend performance and application reliability, driving operational excellence within the team."
+   ],
+   "skills": [
+    "Strong proficiency in backend programming languages such as Java, Python, or Go, with an emphasis on code optimization.",
+    "In-depth knowledge of database management and design, focusing on efficiency, scalability, and data integrity.",
+    "Expertise in RESTful APIs and web services, with experience in API documentation and versioning.",
+    "Solid understanding of cloud computing services and architectures, capable of deploying applications in a cloud environment.",
+    "Experience with containerization technologies like Docker and orchestration tools like Kubernetes, enhancing deployment workflows.",
+    "Ability to write clean, maintainable, and well-tested code, actively promoting code quality standards.",
+    "Excellent problem-solving skills and the ability to troubleshoot complex systems under pressure.",
+    "Strong communication and collaboration skills, fostering teamwork within a diverse environment and ensuring effective stakeholder engagement.",
+    "Familiarity with CI/CD automation tools for streamlined deployment processes, contributing to faster time-to-market.",
+    "Commitment to continuous learning and adapting to evolving technologies, encouraging a culture of innovation."
+   ]
+  }
+ },
+ {
+  "id": "69cfcd338e11352434f06f64",
+  "title": "Junior Devops Engineer",
+  "level": "Junior",
+  "years_of_experience": null,
+  "location": "Kolkata",
+  "business_unit": "Engineering",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "We are seeking a motivated and detail-oriented Junior DevOps Engineer to join our dynamic Engineering team in Kolkata. In this role, you will play a crucial part in fostering collaboration between development and operations, ensuring streamlined processes and efficient deployment practices. You will work alongside experienced engineers to drive automation, improve system reliability, and enhance application performance. This position offers a unique opportunity for growth and skill development within a cutting-edge technology environment.",
+   "education": [
+    "Bachelor's degree in Computer Science, Information Technology, or a related field.",
+    "Relevant certifications, such as AWS Certified DevOps Engineer or equivalent, are advantageous.",
+    "Strong foundation in software development principles and methodologies.",
+    "Familiarity with Linux/Unix operating systems and basic networking concepts."
+   ],
+   "experience": [
+    "Hands-on experience with configuration management tools such as Ansible, Puppet, or Chef.",
+    "Familiarity with Continuous Integration and Continuous Deployment (CI/CD) pipelines and tools like Jenkins or GitLab CI.",
+    "Basic knowledge of cloud services (AWS, Azure, or Google Cloud) and their architectural patterns.",
+    "Experience in scripting languages such as Python, Bash, or Ruby to automate tasks and processes.",
+    "Understanding of containerization technologies, specifically Docker and orchestration tools like Kubernetes.",
+    "Exposure to monitoring and logging tools (e.g., Prometheus, Grafana, ELK Stack) for system performance analysis."
+   ],
+   "responsibilities": [
+    "Collaborate with cross-functional teams to define and implement automation solutions that enhance development workflows.",
+    "Assist in the creation and maintenance of CI/CD pipelines to facilitate rapid and reliable application deployments.",
+    "Monitor system performance and troubleshoot issues to ensure high availability and reliability of applications.",
+    "Participate in code reviews and contribute to improving code quality and operational efficiency.",
+    "Implement security best practices to ensure robust access control, data integrity, and vulnerability management.",
+    "Support the migration and deployment of applications onto cloud environments, optimizing for performance and cost.",
+    "Document operational processes, systems configurations, and troubleshooting guides for internal knowledge sharing.",
+    "Continuously research and evaluate new tools, technologies, and methodologies to enhance DevOps practices."
+   ],
+   "skills": [
+    "Proficiency in scripting languages such as Python or Shell scripting.",
+    "Strong understanding of version control systems, particularly Git.",
+    "Familiarity with configuration management and orchestration tools.",
+    "Experience with containerization and orchestration platforms.",
+    "Basic understanding of cloud computing fundamentals and deployment models.",
+    "Excellent problem-solving skills with attention to detail.",
+    "Strong communication and collaboration skills for effective teamwork.",
+    "Ability to learn quickly and adapt to a fast-paced environment.",
+    "Understanding of Agile methodologies and DevOps culture.",
+    "Willingness to take ownership and responsibility for assigned projects."
+   ]
+  }
+ },
+ {
+  "id": "69d0bb95359e7e30fb75eded",
+  "title": "Junior Full Stack Java Developer",
+  "level": "Junior",
+  "years_of_experience": null,
+  "location": "Kolkata",
+  "business_unit": "Engineeing",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "The Junior Full Stack Java Developer will play a pivotal role in our Engineering department located in Kolkata, contributing to the design, development, and maintenance of high-quality software solutions. This position offers an exciting opportunity for a motivated individual to join a dynamic team, where they will work on innovative technologies and projects that fuel the company’s growth. The ideal candidate will leverage both front-end and back-end development skills to deliver robust applications, while gaining valuable experience and mentorship from seasoned professionals. We are looking for a collaborative team player who is eager to learn and develop their technical expertise in a fast-paced environment.",
+   "education": [
+    "Bachelor's degree in Computer Science, Information Technology, or a related field.",
+    "Relevant certifications in Java development or full-stack development are a plus.",
+    "Strong foundational knowledge in software engineering principles and best practices.",
+    "Participation in coding boot camps or workshops will also be considered."
+   ],
+   "experience": [
+    "Proven experience in developing web applications using Java and frameworks such as Spring or Hibernate.",
+    "Familiarity with front-end technologies including HTML, CSS, JavaScript, and modern libraries or frameworks like React or Angular.",
+    "Experience with database management systems such as MySQL, PostgreSQL, or MongoDB.",
+    "Understanding of RESTful web services and API development.",
+    "Exposure to Agile methodologies and participation in sprint planning and review meetings.",
+    "Hands-on experience with version control systems such as Git, including branching and merging strategies."
+   ],
+   "responsibilities": [
+    "Collaborate with cross-functional teams to gather and analyze requirements for new functionalities.",
+    "Design, build, and maintain scalable and high-performance web applications.",
+    "Participate in code reviews to ensure code quality and adherence to best practices.",
+    "Assist in troubleshooting and debugging software issues and implementing fixes promptly.",
+    "Implement responsive and user-friendly interfaces for improved user experience.",
+    "Write unit and integration tests to validate software functionality and reliability.",
+    "Contribute to the documentation of software designs, processes, and procedures.",
+    "Stay updated with industry trends and emerging technologies to continually enhance skills and knowledge."
+   ],
+   "skills": [
+    "Proficiency in Java and experience with relevant frameworks such as Spring and Hibernate.",
+    "Familiarity with front-end technologies including HTML, CSS, and JavaScript frameworks.",
+    "Knowledge of SQL and experience with relational databases.",
+    "Understanding of RESTful services and API integration.",
+    "Strong problem-solving skills and the ability to analyze and debug code effectively.",
+    "Excellent communication skills with the ability to work collaboratively in a team.",
+    "Adaptability and a willingness to learn new technologies and tools.",
+    "Familiarity with version control tools, particularly Git.",
+    "Basic understanding of Agile software development methodologies.",
+    "Strong time management skills and the ability to handle multiple tasks concurrently."
+   ]
+  }
+ },
+ {
+  "id": "69d53c3815f571fd61d66e06",
+  "title": "Junior Software  Engineer",
+  "level": "Junior",
+  "years_of_experience": null,
+  "location": "Kolkata",
+  "business_unit": "Engineering",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "We are seeking a motivated and enthusiastic Junior Software Engineer to join our dynamic Engineering department located in Kolkata. The successful candidate will play a crucial role in the development and maintenance of cutting-edge software solutions that drive our business forward. This entry-level position offers a fantastic opportunity to work alongside experienced engineers, gaining hands-on experience and honing your technical skills in a collaborative environment. The ideal candidate is eager to learn, contribute innovative ideas, and grow within the organization.",
+   "education": [
+    "Bachelor’s degree in Computer Science, Software Engineering, or a related field.",
+    "Relevant coursework in software development, algorithms, and data structures.",
+    "Certification in software development methodologies (e.g. Agile, Scrum) is a plus.",
+    "Familiarity with programming languages and frameworks relevant to our technology stack."
+   ],
+   "experience": [
+    "Proficient in at least one programming language such as Java, Python, C#, or JavaScript.",
+    "Experience with version control systems like Git, including branching, merging, and pull requests.",
+    "Exposure to software development lifecycle (SDLC) and agile methodologies.",
+    "Familiarity with database management systems and basic SQL is a plus.",
+    "Hands-on experience through internships, academic projects, or personal projects is highly valued.",
+    "Knowledge of development tools and environments (IDEs, compilers, etc.) relevant to software development."
+   ],
+   "responsibilities": [
+    "Participate in the design, development, and testing of software applications that meet business needs.",
+    "Collaborate with senior engineers and team members to understand project requirements and specifications.",
+    "Write clean, maintainable, and efficient code while adhering to best practices and coding standards.",
+    "Conduct debugging and troubleshooting of applications to identify and resolve issues promptly.",
+    "Assist in the preparation of technical documentation and reports outlining project progress and issues.",
+    "Contribute to brainstorming sessions and provide innovative solutions to technical challenges.",
+    "Engage in continuous learning to stay current with emerging technologies and industry trends.",
+    "Participate in code reviews to provide and receive constructive feedback.",
+    "Assist in maintaining and updating existing software applications to improve performance and functionality.",
+    "Support the team in achieving project deadlines and quality assurance standards."
+   ],
+   "skills": [
+    "Strong problem-solving abilities and analytical thinking.",
+    "Excellent verbal and written communication skills.",
+    "Ability to work collaboratively in a team-oriented environment.",
+    "Familiarity with software development tools and technologies.",
+    "Basic understanding of cloud computing concepts.",
+    "Enthusiasm for learning new technologies and methodologies.",
+    "Time management skills to handle multiple tasks efficiently.",
+    "Attention to detail and a focus on delivering high-quality software.",
+    "Ability to adapt to changing requirements and challenges.",
+    "Proactive attitude and a willingness to take initiative."
+   ]
+  }
+ },
+ {
+  "id": "69d560ca15f571fd61d66eff",
+  "title": "Mid Data scientist",
+  "level": "Mid",
+  "years_of_experience": null,
+  "location": "kolkata",
+  "business_unit": "data and analytics ",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "The Mid-Level Data Scientist plays a crucial role in the Data and Analytics Department by transforming raw data into actionable insights that drive strategic decision-making. This position requires a blend of technical expertise and analytical acumen to design, develop, and implement advanced data modeling techniques. The ideal candidate will collaborate closely with cross-functional teams to understand business challenges and identify data-driven solutions. With an emphasis on leveraging statistical methodologies and machine learning algorithms, the Data Scientist will enhance our data capabilities and contribute significantly to our company's success.",
+   "education": [
+    "Master's degree in Data Science, Statistics, Mathematics, Computer Science, or a related field.",
+    "Bachelor's degree in a quantitative discipline is required.",
+    "Additional certifications in Data Science, Machine Learning, or Artificial Intelligence are preferred.",
+    "Strong foundation in statistical analysis, data mining, and machine learning techniques."
+   ],
+   "experience": [
+    "3-5 years of experience in a data analysis or data science role, preferably within a corporate setting.",
+    "Demonstrated experience in developing and deploying machine learning models into production environments.",
+    "Expertise in working with large datasets and proficiency in data wrangling techniques.",
+    "Experience with data visualization tools such as Tableau, Power BI, or similar to present insights effectively.",
+    "Hands-on experience programming in Python and/or R for data analysis and model development.",
+    "Familiarity with database technologies such as SQL, NoSQL, or cloud-based data platforms."
+   ],
+   "responsibilities": [
+    "Design and implement scalable machine learning models to address complex business problems.",
+    "Collaborate with stakeholders to define project scopes, deliverables, and timelines for data science initiatives.",
+    "Conduct exploratory data analysis to identify trends, patterns, and anomalies in datasets.",
+    "Translate business objectives into quantitative data analysis and actionable insights.",
+    "Develop data-driven recommendations and effectively communicate them to non-technical audiences.",
+    "Stay updated with the latest data science trends, methodologies, and technologies to apply innovative solutions.",
+    "Mentor junior data scientists and contribute to skill development within the team.",
+    "Participate in the end-to-end lifecycle of data analysis projects, from data collection and processing to model evaluation and deployment.",
+    "Perform rigorous testing and validation of models to ensure accuracy and robustness.",
+    "Contribute to the development of best practices for data science workflows and procedures across the department."
+   ],
+   "skills": [
+    "Proficiency in programming languages such as Python and R.",
+    "Strong understanding of statistical analysis and machine learning algorithms.",
+    "Excellent data visualization skills using tools like Tableau or Power BI.",
+    "Solid knowledge of SQL and experience with database management.",
+    "Ability to translate complex technical concepts into clear business recommendations.",
+    "Strong problem-solving skills and a critical thinking mindset.",
+    "Effective communication skills for collaborating with cross-functional teams.",
+    "Experience with cloud platforms such as AWS, Azure, or Google Cloud preferable.",
+    "Strong project management abilities and proficiency in managing multiple priorities.",
+    "Self-motivated with a passion for continuous learning and professional development."
+   ]
+  }
+ },
+ {
+  "id": "69df9701f53ba980856db2b0",
+  "title": "Mid data scientist",
+  "level": "Mid",
+  "years_of_experience": null,
+  "location": "Delhi",
+  "business_unit": "Engineering ",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "The Mid-level Data Scientist will play a crucial role in the Engineering department, harnessing data to drive decision-making and improve operational efficiencies. This position requires a blend of technical acumen and innovative thinking to develop predictive models and meaningful data insights. The candidate will collaborate with cross-functional teams to analyze complex datasets, translating findings into strategic recommendations. Successful candidates will contribute to the advancement of our data-driven culture, fostering innovation and excellence within our engineering processes.",
+   "education": [
+    "Bachelor's or Master's degree in Data Science, Computer Science, Statistics, Mathematics, or related field.",
+    "Strong coursework in machine learning, data mining, and statistical analysis.",
+    "Familiarity with data visualization tools and techniques as part of the academic curriculum.",
+    "Participation in relevant research projects or internships in data analytics during higher education."
+   ],
+   "experience": [
+    "A minimum of 4-5 years of professional experience in data science or a related analytical field.",
+    "Proven experience in developing and implementing predictive models to derive actionable insights from large datasets, enhancing operational strategies.",
+    "Hands-on proficiency with statistical programming languages such as Python or R, as well as SQL for efficient data manipulation and extraction.",
+    "Demonstrable experience deploying machine learning models into production environments, showcasing a thorough understanding of model lifecycle, scalability, and performance optimization.",
+    "A solid track record of collaborating in multidisciplinary teams, effectively engaging with stakeholders to define, align, and prioritize data requirements and business objectives.",
+    "Exposure to big data technologies (e.g., Hadoop, Spark) and a proven ability to manage, analyze, and draw insights from voluminous datasets in various formats."
+   ],
+   "responsibilities": [
+    "Design, develop, and validate predictive models to support strategic initiatives and operational decision-making across engineering projects.",
+    "Collaborate with engineering teams to identify data-driven opportunities for optimization and process improvement.",
+    "Translate complex data findings into clear, actionable insights that can be understood by non-technical stakeholders.",
+    "Conduct comprehensive data analyses and mining to support engineering processes, delivering recommendations based on quantitative research.",
+    "Maintain and enhance existing data models and algorithms, ensuring accuracy and relevance as project requirements evolve.",
+    "Create and maintain dashboards and visualization tools to effectively communicate data insights to various teams.",
+    "Participate in peer reviews and contribute to knowledge-sharing initiatives within the data science community.",
+    "Stay abreast of industry trends, research, and best practices in data science and machine learning to enhance organizational capabilities."
+   ],
+   "skills": [
+    "Proficient in programming languages such as Python, R, and SQL.",
+    "Strong analytical skills with the ability to interpret complex data and translate it into understandable insights.",
+    "In-depth knowledge of machine learning algorithms and statistical analysis methods.",
+    "Excellent problem-solving skills with an innovative approach to complex challenges.",
+    "Effective communication skills to convey technical findings to a non-technical audience.",
+    "Ability to work collaboratively in a cross-functional team environment.",
+    "Strong time management and organizational skills, capable of managing multiple projects simultaneously.",
+    "Familiarity with data visualization tools such as Tableau, Power BI, or similar.",
+    "Experience with big data tools and frameworks (e.g., Hadoop, Spark) is an asset.",
+    "Continuous learner with a proactive approach to professional development in data science."
+   ]
+  }
+ },
+ {
+  "id": "69e2395715164ddca2983dd3",
+  "title": "Mid Data  Engineer",
+  "level": "Mid",
+  "years_of_experience": null,
+  "location": "Delhi",
+  "business_unit": "Engineering",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "The Mid Data Engineer will play a pivotal role in our Engineering department, utilizing advanced data processing and analysis techniques to enhance our data infrastructure. The ideal candidate will collaborate with cross-functional teams to transform raw data into actionable insights, ensuring data accuracy, reliability, and accessibility. This position will contribute to the development of scalable data pipelines and storage solutions, aimed at supporting data-driven decision-making across the organization. We are seeking a passionate individual who thrives in a fast-paced environment and is committed to advancing the company’s data engineering practices.",
+   "education": [
+    "Bachelor's degree in Computer Science, Information Technology, Data Engineering, or a related field.",
+    "Master's degree in a relevant discipline is preferred but not required.",
+    "Relevant certifications in data engineering or data management will be an added advantage.",
+    "Continuous professional development in data related courses/technologies is highly encouraged."
+   ],
+   "experience": [
+    "Minimum of 3 years of experience working as a Data Engineer or in a similar role within a data-centric environment.",
+    "Proven track record of designing and implementing robust data pipelines using SQL, Python, or Scala.",
+    "Experience with big data technologies such as Apache Hadoop, Spark, or Kafka to manage large datasets and complex data workflows.",
+    "Hands-on experience with cloud-based data platforms like AWS, Azure, or Google Cloud, particularly with services related to data storage and processing.",
+    "In-depth knowledge of ETL (Extract, Transform, Load) processes and experience with tools such as Apache Airflow or Talend.",
+    "Familiarity with database technologies such as PostgreSQL, MySQL, or NoSQL databases (e.g., MongoDB, Cassandra)."
+   ],
+   "responsibilities": [
+    "Design, develop, and maintain data pipelines to facilitate the smooth transfer and processing of data across various systems.",
+    "Collaborate with data scientists, analysts, and other stakeholders to understand data needs and deliver comprehensive data solutions.",
+    "Monitor and optimize data performance and storage solutions to ensure efficient data retrieval and processing.",
+    "Implement data quality measures and standardization processes to improve data integrity and accuracy.",
+    "Analyze complex datasets to identify trends, anomalies, and insights that can inform strategic business decisions.",
+    "Continually evaluate emerging technologies and methodologies to enhance our data engineering practices and infrastructure.",
+    "Develop and maintain documentation for data architecture, data flows, and systems to ensure clarity and continuity.",
+    "Provide mentorship and guidance to junior data engineering staff, fostering a collaborative and learning-focused environment."
+   ],
+   "skills": [
+    "Proficient in SQL and experience with various database management systems.",
+    "Strong programming skills in Python and/or Scala for data manipulation and analysis.",
+    "Deep understanding of ETL processes and data pipeline design principles.",
+    "Solid knowledge of big data technologies including Hadoop, Spark, and cloud solutions.",
+    "Excellent problem-solving abilities with a focus on identifying and resolving data-related issues.",
+    "Strong communication skills, capable of articulating technical concepts to non-technical stakeholders.",
+    "Experience with version control systems such as Git for collaborative development.",
+    "Ability to work independently as well as part of a dynamic team.",
+    "Detail-oriented mindset with a focus on delivering high-quality data initiatives.",
+    "Familiarity with data governance and compliance best practices is a plus."
+   ]
+  }
+ },
+ {
+  "id": "69f6f207390ba64ccaa688c4",
+  "title": "Junior App Developer",
+  "level": "Junior",
+  "years_of_experience": null,
+  "location": "Kolkata",
+  "business_unit": "Engineering",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "As a Junior App Developer in our Engineering department, you will play a pivotal role in the design, implementation, and maintenance of cutting-edge mobile applications. Your contributions will support our mission to deliver innovative and user-friendly solutions to our clients. You will collaborate with a dynamic team of developers, designers, and QA engineers to enhance application performance and usability. This is an excellent opportunity for aspiring developers to grow their skill set in a fast-paced and supportive environment.",
+   "education": [
+    "Bachelor's degree in Computer Science, Software Engineering, or a related field.",
+    "Strong understanding of programming principles and software development methodologies.",
+    "Certification in mobile app development (e.g., Android, iOS) is a plus.",
+    "Courses in user interface design, database management, or related technologies are advantageous."
+   ],
+   "experience": [
+    "Previous internship or academic project experience in mobile application development.",
+    "Exposure to Android and/or iOS development frameworks such as Java, Kotlin, Swift, or Objective-C.",
+    "Familiarity with RESTful APIs and data exchange formats (e.g., JSON, XML).",
+    "Understanding of version control systems, particularly Git.",
+    "Experience with UI/UX design principles and best practices.",
+    "Basic knowledge of database technologies like SQLite or Firebase."
+   ],
+   "responsibilities": [
+    "Collaborate with the development team to define application features and requirements.",
+    "Assist in the design and development of user-friendly mobile applications for various platforms.",
+    "Write clean, maintainable, and well-documented code under the guidance of senior developers.",
+    "Participate in code reviews to ensure code quality and best practices are followed.",
+    "Troubleshoot and debug applications to enhance performance and user experience.",
+    "Support the ongoing maintenance and optimization of existing applications.",
+    "Contribute to the testing process, including unit testing and functional testing.",
+    "Stay updated with the latest industry trends and technologies to bring innovative ideas to the team.",
+    "Engage in agile methodologies, attending daily stand-ups and sprint planning sessions.",
+    "Work closely with cross-functional teams to ensure timely delivery of projects."
+   ],
+   "skills": [
+    "Proficient in Java, Kotlin, Swift, or Objective-C for mobile app development.",
+    "Strong problem-solving skills and analytical thinking.",
+    "Understanding of software development life cycle (SDLC) principles.",
+    "Familiarity with mobile application architecture patterns such as MVC, MVP, or MVVM.",
+    "Experience with development tools like Android Studio, Xcode, or Visual Studio Code.",
+    "Ability to work collaboratively in a team-oriented environment.",
+    "Excellent verbal and written communication skills.",
+    "A passion for learning new technologies and staying updated with industry trends.",
+    "Attention to detail and strong organizational skills.",
+    "Basic understanding of cloud services and mobile app deployment processes."
+   ]
+  }
+ },
+ {
+  "id": "69fe5970c0c052590f4b10c9",
+  "title": "Junior Frontend Developer",
+  "level": "Junior",
+  "years_of_experience": null,
+  "location": "Kolkata",
+  "business_unit": "Engineering",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "We are seeking a motivated and detail-oriented Junior Frontend Developer to join our Engineering department in Kolkata. The ideal candidate will play a key role in enhancing user experiences through the development of dynamic and responsive web applications. This position offers a unique opportunity to work collaboratively with senior developers and design teams, fostering growth and professional development in a fast-paced environment. You will be instrumental in creating cutting-edge solutions that ensure our applications meet modern web standards and user expectations.",
+   "education": [
+    "Bachelor's degree in Computer Science, Software Engineering, or a related field.",
+    "Certification in Frontend Development or Web Technologies is a plus.",
+    "Relevant coursework in JavaScript, HTML, CSS, and web design principles.",
+    "Participation in coding boot camps or workshops can be considered."
+   ],
+   "experience": [
+    "1-2 years of professional experience in frontend development or web design.",
+    "Proficient in HTML, CSS, and JavaScript with a strong understanding of web standards.",
+    "Experience using frontend frameworks such as React, Angular, or Vue.js.",
+    "Familiarity with version control systems, particularly Git.",
+    "Exposure to responsive and mobile-first design principles.",
+    "Prior internships or projects involving UI/UX design will be advantageous."
+   ],
+   "responsibilities": [
+    "Collaborate with the design team to implement user-friendly interfaces and engaging user experiences.",
+    "Develop, test, and maintain high-quality web applications that adhere to industry best practices.",
+    "Optimize applications for maximum speed and scalability while ensuring responsiveness across devices.",
+    "Assist in troubleshooting, debugging, and conducting code reviews to maintain code quality.",
+    "Participate in agile development processes, including sprint planning and daily stand-ups.",
+    "Maintain up-to-date knowledge of industry trends, emerging technologies, and tools related to frontend development.",
+    "Contribute to documentation for codebases and development processes.",
+    "Implement web accessibility standards to enhance usability for all users."
+   ],
+   "skills": [
+    "Strong knowledge of HTML, CSS, and JavaScript.",
+    "Familiarity with front-end frameworks like React, Angular, or Vue.js.",
+    "Understanding of responsive design and web performance optimization.",
+    "Basic experience with RESTful APIs and asynchronous request handling.",
+    "Ability to write clean, maintainable code with proper documentation.",
+    "Good communication skills for team collaboration and effective stakeholder engagement.",
+    "Problem-solving mindset with a keen attention to detail.",
+    "Ability to manage time effectively and meet project deadlines.",
+    "Basic understanding of SEO principles and their application in web development.",
+    "Willingness to learn and adapt to new tools and technologies."
+   ],
+   "non_negotiables": [
+    "Minimum of 1 year of experience in frontend development.",
+    "Strong proficiency in HTML, CSS, and JavaScript."
+   ]
+  }
+ },
+ {
+  "id": "69feca0efeaff7b5b136f015",
+  "title": "Junior Software Engineer",
+  "level": "Junior",
+  "years_of_experience": null,
+  "location": "Kolkata",
+  "business_unit": "Engineering",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "The Junior Software Engineer will be an integral part of our dynamic Engineering team in Kolkata, responsible for designing, developing, and maintaining innovative software solutions. This position offers an exciting opportunity for an enthusiastic individual with a passion for technology and problem-solving to grow their skills and take on new challenges. The ideal candidate will contribute to various projects, collaborating with cross-functional teams to deliver high-quality software products. Our commitment to excellence and continuous learning creates an environment where junior engineers can thrive and make significant contributions from day one.",
+   "education": [
+    "Bachelor's degree in Computer Science, Software Engineering, or a related field.",
+    "Strong foundational knowledge in algorithms and data structures.",
+    "Completion of relevant coursework in programming languages and software development methodologies.",
+    "Internship or project experience related to software development is preferred."
+   ],
+   "experience": [
+    "Demonstrated experience with at least one programming language such as Java, Python, or C++ through academic projects or internships.",
+    "Familiarity with web development technologies, including HTML, CSS, and JavaScript.",
+    "Active participation in coding challenges or hackathons, showcasing problem-solving abilities.",
+    "Experience in using version control systems, preferably Git, for collaborative software development.",
+    "Basic understanding of database management systems and SQL.",
+    "Exposure to Agile software development practices and methodologies."
+   ],
+   "responsibilities": [
+    "Assist in the design, development, and implementation of software features and enhancements.",
+    "Collaborate with senior engineers and product managers to gather requirements and propose technical solutions.",
+    "Participate in code reviews to ensure code quality and adherence to best practices.",
+    "Troubleshoot and debug applications to optimize performance and resolve issues.",
+    "Contribute to documentation including design specifications, technical notes, and user manuals.",
+    "Engage in continuous learning to stay updated with industry trends and emerging technologies.",
+    "Support testing initiatives to validate software deliverables and ensure reliability.",
+    "Contribute to team meetings, sharing insights and suggestions for process improvements."
+   ],
+   "skills": [
+    "Proficiency in at least one programming language (Java, Python, C++, etc.).",
+    "Understanding of web technologies (HTML, CSS, JavaScript).",
+    "Basic knowledge of databases and SQL.",
+    "Familiarity with software development methodologies (Agile, Scrum).",
+    "Strong problem-solving and analytical skills.",
+    "Ability to work collaboratively in a team-oriented environment.",
+    "Good communication skills for technical and non-technical stakeholders.",
+    "Willingness to learn and adapt to new technologies and challenges.",
+    "Ability to manage time effectively and prioritize tasks.",
+    "Attention to detail and a commitment to delivering high-quality software."
+   ],
+   "non_negotiables": [
+    "Bachelor's degree in Computer Science or a related field",
+    "Proficiency in at least one programming language such as Java, Python, or C++",
+    "Experience working with version control systems, preferably Git",
+    "Basic understanding of MySQL and database management systems"
+   ]
+  }
+ },
+ {
+  "id": "69ff2a18666fa4827cd71243",
+  "title": "Junior Backend Engineer",
+  "level": "Junior",
+  "years_of_experience": null,
+  "location": "Kolkata",
+  "business_unit": "Engineering",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "The Junior Backend Engineer will play a pivotal role in the development and maintenance of server-side logic, ensuring high performance and responsiveness of applications. This position is tailored for innovative individuals eager to learn and apply their skills in a collaborative, fast-paced environment. The role will involve contributing to various projects, taking ownership of tasks, and participating in design discussions. You'll have the opportunity to work alongside experienced engineers and contribute to meaningful and impactful products.",
+   "education": [
+    "Bachelor's degree in Computer Science, Engineering, or a related field.",
+    "Strong foundational understanding of algorithms and data structures.",
+    "Courses or certifications in backend development technologies and methodologies preferred.",
+    "Experience with database management systems and RESTful services is a plus."
+   ],
+   "experience": [
+    "Prior internships or academic projects that involve backend development and server-side programming.",
+    "Familiarity with at least one backend programming language such as Java, Python, Node.js, or Ruby.",
+    "Understanding of web frameworks like Spring, Django, Express, or similar.",
+    "Exposure to version control systems, particularly Git.",
+    "Experience in working with databases such as MySQL, PostgreSQL, or MongoDB.",
+    "Participation in coding bootcamps or workshops dedicated to backend technologies."
+   ],
+   "responsibilities": [
+    "Assist in the development and maintenance of server-side components for high-traffic applications.",
+    "Collaborate with front-end developers to integrate user-facing elements with server-side logic.",
+    "Write clean, scalable, and efficient code according to best practices and coding standards.",
+    "Participate in code reviews to foster knowledge sharing and maintain high code quality.",
+    "Troubleshoot, debug, and optimize existing code to improve performance and user experience.",
+    "Contribute to the design and implementation of database schemas that are robust and efficient.",
+    "Engage with team members in Agile methodologies, including sprint planning and retrospective meetings.",
+    "Stay updated with emerging technologies and trends to bring innovative solutions to the team."
+   ],
+   "skills": [
+    "Proficiency in at least one backend programming language (Java, Python, Node.js).",
+    "Familiarity with web frameworks (Spring, Django, Express).",
+    "Basic understanding of RESTful APIs and web services.",
+    "Knowledge of database management systems (MySQL, PostgreSQL).",
+    "Experience with version control (Git).",
+    "Understanding of cloud platforms and services (AWS, GCP, or Azure).",
+    "Strong problem-solving and analytical skills.",
+    "Excellent communication and teamwork capabilities.",
+    "Desire to learn and adapt to new technologies quickly.",
+    "Basic familiarity with DevOps practices and environments."
+   ],
+   "non_negotiables": [
+    "Bachelor's degree in Computer Science, Engineering, or a related field.",
+    "Minimum of 1 internship or project involving backend development."
+   ]
+  }
+ },
+ {
+  "id": "6a01af5539188be27ba8e010",
+  "title": "Mid Project Manager",
+  "level": "Mid",
+  "years_of_experience": "6",
+  "location": "Ahmedabad",
+  "business_unit": "Green Energy",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "The Mid Project Manager in the Green Energy department will play a pivotal role in overseeing and coordinating renewable energy projects aimed at driving sustainable solutions in Ahmedabad. This individual will leverage their previous experience in power plants to ensure that project goals are met within scope and budget while adhering to the highest environmental standards. By facilitating collaboration among diverse stakeholders, the Project Manager will contribute to innovative energy management practices and promote green technologies. The successful candidate will bring strategic vision and effective leadership to optimize project efficiency and impact.",
+   "education": [
+    "Bachelor's degree in Environmental Engineering, Project Management, Renewable Energy, or a related field.",
+    "Master's degree in Project Management, Business Administration, or Sustainable Energy (preferred).",
+    "Certification in Project Management Professional (PMP) or equivalent is highly desirable.",
+    "Training in Agile methodologies or other project management frameworks is advantageous."
+   ],
+   "experience": [
+    "Minimum of 3-5 years of proven experience in project management within the renewable energy sector or environmental projects, with a particular focus on power plants.",
+    "Demonstrated success in managing cross-functional teams and complex projects from inception to completion, utilizing knowledge gained in power plant operations.",
+    "Expertise in financial management of projects including budgeting, forecasting, and variance analysis.",
+    "Experience with regulatory compliance and understanding of environmental impact assessments that are specific to power generation.",
+    "Proficient in stakeholder engagement, managing expectations across corporate, government, and community entities, particularly in the context of power projects.",
+    "Experience with green technologies, energy efficiency initiatives, or sustainable development projects, preferably in power generation contexts."
+   ],
+   "responsibilities": [
+    "Lead the planning, execution, and delivery of renewable energy projects while ensuring alignment with organizational goals.",
+    "Develop comprehensive project plans that outline schedules, resources, scope, and deliverables.",
+    "Coordinate with internal teams and external partners to mobilize resources effectively and manage project timelines.",
+    "Monitor project performance, identifying risks and issues, drawing on previous power plant experience to address challenges.",
+    "Facilitate communication and reporting to stakeholders, including progress updates and technical findings.",
+    "Ensure compliance with health, safety, and environmental regulations throughout the project lifecycle.",
+    "Conduct post-project evaluations to capture learnings and leverage insights for future initiatives.",
+    "Promote ongoing relationships with government bodies and industry partners to drive collaborative efforts.",
+    "Support business development initiatives by preparing proposals and contributing to bids for new projects.",
+    "Stay abreast of industry trends, legislation, and technologies that impact green energy initiatives."
+   ],
+   "skills": [
+    "Strong project management and organizational skills.",
+    "Excellent written and verbal communication capabilities.",
+    "Proficient in project management software (e.g., MS Project, Trello, Asana).",
+    "Ability to analyze data and make evidence-based decisions.",
+    "Strong leadership skills to inspire and motivate project teams.",
+    "Problem-solving skills with a proactive approach to challenges.",
+    "Negotiation and conflict resolution skills.",
+    "Understanding of budgeting processes and financial analytics.",
+    "Knowledge of renewable energy systems and sustainability practices.",
+    "Capability to work under pressure and meet deadlines.",
+    "Familiarity with power plant operations and integration of renewable technologies."
+   ],
+   "non_negotiables": [
+    "Minimum of 3 years' experience specifically in project management within the green energy or sustainability sector.",
+    "Project Management Professional (PMP) certification or equivalent must be current and valid."
+   ]
+  }
+ },
+ {
+  "id": "6ac39ab3498eaeda0e98ba59",
+  "title": "Junior Junior Software Engineer",
+  "level": "Junior",
+  "years_of_experience": null,
+  "location": "Kolkata",
+  "business_unit": "Engineering",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "The Junior Software Engineer will join our fast‑growing Engineering team in Kolkata, contributing to the design, development, and maintenance of high‑impact, customer‑facing applications. This role offers a unique opportunity to learn from seasoned engineers while gaining hands‑on experience with modern cloud‑native technologies and agile delivery practices. You will be instrumental in translating product requirements into clean, efficient code and ensuring that our services meet the highest standards of reliability and performance. As a foundational member of the team, you will grow your technical expertise, collaborate across cross‑functional groups, and help shape the next generation of our platform.",
+   "education": [
+    "Bachelor of Technology (B.Tech) or Bachelor of Engineering (B.E.) in Computer Science, Software Engineering, or a closely related discipline from an accredited institution.",
+    "Minimum cumulative GPA of 3.0/4.0 (or equivalent) to demonstrate academic rigor.",
+    "Completion of coursework in Data Structures, Algorithms, Operating Systems, Database Systems, and Object‑Oriented Programming.",
+    "Relevant certifications or coursework in cloud platforms (e.g., AWS Cloud Practitioner, Google Cloud Fundamentals) are a strong plus."
+   ],
+   "experience": [
+    "0–1 years of professional experience or internships involving software development, preferably in a product‑oriented environment.",
+    "Demonstrated ability to design, code, test, and debug applications in at least one modern programming language (e.g., Java, Python, Go, or C#).",
+    "Hands‑on experience with version‑control systems, especially Git, including branching, pull‑request workflows, and code reviews.",
+    "Exposure to Agile or Scrum methodologies, participating in sprint planning, stand‑ups, and retrospectives.",
+    "Development of at least one end‑to‑end software project (academic, personal, or open‑source) that showcases problem‑solving and architectural thinking.",
+    "Familiarity with RESTful API design and consumption, and basic understanding of relational (e.g., MySQL, PostgreSQL) or NoSQL (e.g., DynamoDB, MongoDB) databases."
+   ],
+   "responsibilities": [
+    "Collaborate with senior engineers and product managers to translate functional specifications into clean, maintainable code.",
+    "Write unit, integration, and functional tests to ensure high code coverage and reliability before each release.",
+    "Participate in daily stand‑ups, sprint planning, and retrospective meetings, providing status updates and raising blockers promptly.",
+    "Debug and resolve production incidents under guidance, performing root‑cause analysis and documenting fixes.",
+    "Maintain and contribute to shared code repositories, adhering to branch‑strategy, pull‑request, and code‑review best practices.",
+    "Assist in the continuous integration/continuous deployment (CI/CD) pipeline by creating build scripts and monitoring deployment health.",
+    "Document technical designs, APIs, and system configurations to promote knowledge sharing across the team.",
+    "Stay current with emerging technologies and industry trends, proactively suggesting improvements to existing systems.",
+    "Support the creation of technical documentation and user guides for internal and external stakeholders.",
+    "Engage in peer‑programming sessions and mentorship opportunities to accelerate personal and team growth."
+   ],
+   "skills": [
+    "Proficiency in at least one object‑oriented language (Java, Python, C#, or Go).",
+    "Strong grasp of algorithms, data structures, and complexity analysis.",
+    "Experience with Git and modern code‑review workflows.",
+    "Understanding of RESTful API design and HTTP fundamentals.",
+    "Familiarity with relational databases (SQL) and basic query optimization.",
+    "Exposure to containerization (Docker) and orchestration concepts (Kubernetes) is advantageous.",
+    "Ability to write clear, concise, and well‑documented code.",
+    "Effective problem‑solving skills with a focus on root‑cause analysis.",
+    "Excellent verbal and written communication, capable of articulating technical concepts to diverse audiences.",
+    "Team‑oriented mindset with strong collaboration and interpersonal skills.",
+    "Adaptability to fast‑changing priorities and a willingness to learn new technologies quickly."
+   ],
+   "non_negotiables": [
+    "Bachelor’s degree in Computer Science, Software Engineering, or a directly related field with a minimum 3.0 GPA.",
+    "0–1 years of hands‑on software development experience, including at least one internship or academic project with production‑grade code.",
+    "Demonstrated proficiency in Java or Python (minimum of 1 year of consistent coding practice).",
+    "Legal authorization to work full‑time in India, with the ability to be based in Kolkata for on‑site collaboration."
+   ]
+  }
+ },
+ {
+  "id": "6ac674bfa6658a6c1e743b9f",
+  "title": "Senior Frontend Engineer",
+  "level": "Senior",
+  "years_of_experience": "4-7",
+  "location": "Bengaluru, India",
+  "business_unit": "Engineering",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "Build fast, accessible, delightful web experiences for our flagship product used by thousands of recruiters daily.",
+   "education": [
+    "B.Tech/B.E. in Computer Science or equivalent experience"
+   ],
+   "experience": [
+    "4+ years building production React apps",
+    "Experience with component systems & performance tuning"
+   ],
+   "responsibilities": [
+    "Own frontend features end-to-end",
+    "Collaborate with design on pixel-perfect UI",
+    "Improve Core Web Vitals",
+    "Mentor junior engineers"
+   ],
+   "skills": [
+    "React",
+    "TypeScript",
+    "Next.js",
+    "Tailwind CSS",
+    "Node.js"
+   ],
+   "non_negotiables": [
+    "Strong JavaScript fundamentals",
+    "Hands-on React experience"
+   ]
+  }
+ },
+ {
+  "id": "6ac674bfa6658a6c1e743ba0",
+  "title": "Backend Engineer (Python)",
+  "level": "Mid",
+  "years_of_experience": "2-5",
+  "location": "Remote",
+  "business_unit": "Platform",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "Design and scale the APIs and data pipelines powering our AI hiring platform.",
+   "education": [
+    "Bachelor's in CS or equivalent"
+   ],
+   "experience": [
+    "3+ years in backend development",
+    "Experience with async Python and REST APIs"
+   ],
+   "responsibilities": [
+    "Build FastAPI services",
+    "Model data in MongoDB",
+    "Containerize with Docker",
+    "Deploy on AWS"
+   ],
+   "skills": [
+    "Python",
+    "FastAPI",
+    "MongoDB",
+    "Docker",
+    "AWS"
+   ],
+   "non_negotiables": [
+    "Python proficiency",
+    "Understanding of REST/async"
+   ]
+  }
+ },
+ {
+  "id": "6ac674bfa6658a6c1e743ba1",
+  "title": "Full Stack Developer",
+  "level": "Mid",
+  "years_of_experience": "2-4",
+  "location": "Pune, India",
+  "business_unit": "Product",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "Ship features across the stack — from React UI to Node APIs — in a fast-moving product team.",
+   "education": [
+    "Any graduate with strong portfolio"
+   ],
+   "experience": [
+    "2+ years full-stack experience"
+   ],
+   "responsibilities": [
+    "Build React frontends",
+    "Write Node/Express APIs",
+    "Work with MongoDB",
+    "Own features end-to-end"
+   ],
+   "skills": [
+    "React",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "TypeScript"
+   ],
+   "non_negotiables": [
+    "JavaScript/TypeScript",
+    "Full-stack mindset"
+   ]
+  }
+ },
+ {
+  "id": "6ac674bfa6658a6c1e743ba2",
+  "title": "Data Analyst",
+  "level": "Junior",
+  "years_of_experience": "0-2",
+  "location": "Hyderabad, India",
+  "business_unit": "Analytics",
+  "published_at": "2026-10-07T16:35:09.167446+00:00",
+  "jd": {
+   "purpose": "Turn hiring data into insights that help recruiters make better decisions.",
+   "education": [
+    "Bachelor's in Statistics, CS, or related"
+   ],
+   "experience": [
+    "Internship or 1+ year in analytics"
+   ],
+   "responsibilities": [
+    "Write SQL queries",
+    "Build dashboards",
+    "Analyze funnel metrics",
+    "Present findings"
+   ],
+   "skills": [
+    "SQL",
+    "Python",
+    "Pandas",
+    "Power BI",
+    "Excel"
+   ],
+   "non_negotiables": [
+    "SQL basics",
+    "Analytical thinking"
+   ]
+  }
+ },
+ {
+  "id": "6ac67d0c84d23bbb4fd81a86",
+  "title": "Senior Software Engineer 3",
+  "level": "Senior",
+  "years_of_experience": "7-10",
+  "location": "Paris",
+  "business_unit": "Engineering",
+  "published_at": "2026-10-07T17:20:06.254006+00:00",
+  "jd": {
+   "purpose": "The Senior Software Engineer III will be a technical leader within our Paris Engineering hub, driving the design, development, and delivery of high‑impact, scalable services that power millions of users worldwide. You will partner closely with product managers, UX designers, and cross‑functional stakeholders to translate ambitious product visions into robust, production‑grade code. This role demands deep expertise in cloud‑native architectures, a passion for mentorship, and a relentless focus on performance, reliability, and security. As a senior technical authority, you will influence architectural roadmaps, champion best‑in‑class engineering practices, and help shape the future of our platform’s core capabilities.",
+   "education": [
+    "Master’s degree (or higher) in Computer Science, Software Engineering, Electrical Engineering, or a closely related technical discipline.",
+    "Bachelor’s degree with equivalent professional experience may be considered if accompanied by demonstrable mastery of complex software systems.",
+    "Formal coursework or certification in distributed systems, cloud computing, or large‑scale data processing.",
+    "Continuing education through reputable MOOCs, workshops, or conferences that demonstrate a commitment to staying current with emerging technologies."
+   ],
+   "experience": [
+    "7+ years of professional software engineering experience, with at least 3 years designing and shipping large‑scale, customer‑facing services in a fast‑paced environment.",
+    "Proven track record of leading end‑to‑end delivery of high‑availability micro‑service architectures deployed on public cloud platforms (AWS, GCP, or Azure).",
+    "Demonstrated expertise in at least one modern programming language such as Java, Kotlin, Go, or Scala, with deep knowledge of object‑oriented and functional paradigms.",
+    "Hands‑on experience with container orchestration (Kubernetes, Docker Swarm) and CI/CD pipelines (Jenkins, GitHub Actions, Spinnaker).",
+    "Successful mentorship of junior engineers, including code reviews, pair‑programming, and technical coaching that elevated team performance.",
+    "Experience collaborating with product, data, security, and reliability teams to define requirements, set SLAs, and conduct post‑mortems for complex incidents."
+   ],
+   "responsibilities": [
+    "Architect, develop, and maintain highly performant, fault‑tolerant services that serve a global user base while adhering to strict latency and throughput SLAs.",
+    "Lead technical design reviews, providing constructive feedback and ensuring alignment with architectural principles and security standards.",
+    "Drive the adoption of cloud‑native patterns, including serverless functions, event‑driven processing, and infrastructure‑as‑code, to accelerate time‑to‑market.",
+    "Own the full software development lifecycle—from requirements gathering, prototyping, and implementation to testing, deployment, and production monitoring.",
+    "Implement automated testing strategies (unit, integration, contract, and chaos testing) to guarantee code quality and system resilience.",
+    "Collaborate with Site Reliability Engineering (SRE) to define observability metrics, set up alerting, and continuously improve reliability through root‑cause analysis.",
+    "Mentor and upskill engineering team members through workshops, brown‑bag sessions, and one‑on‑one coaching, fostering a culture of continuous learning.",
+    "Act as a liaison between engineering and product leadership, translating business goals into technical roadmaps and realistic delivery timelines.",
+    "Champion security best practices, performing threat modeling, code hardening, and ensuring compliance with GDPR and industry‑specific regulations.",
+    "Contribute to open‑source initiatives or internal developer tools that enhance productivity across the organization."
+   ],
+   "skills": [
+    "Expertise in Java and Kotlin (or Go/Scala) with strong grasp of concurrency and memory management.",
+    "Deep understanding of cloud platforms (AWS, GCP, or Azure) and associated services (e.g., Lambda, Cloud Run, Pub/Sub, S3, DynamoDB).",
+    "Proficiency with containerization (Docker) and orchestration (Kubernetes, Helm).",
+    "Strong command of RESTful APIs, gRPC, and asynchronous messaging (Kafka, Pub/Sub).",
+    "Experience with relational (PostgreSQL, MySQL) and NoSQL (Cassandra, DynamoDB) data stores.",
+    "Solid foundation in CI/CD tooling and infrastructure‑as‑code (Terraform, CloudFormation, Pulumi).",
+    "Familiarity with observability stacks (Prometheus, Grafana, ELK, OpenTelemetry).",
+    "Excellent problem‑solving abilities and a data‑driven approach to performance tuning.",
+    "Outstanding communication skills in both French and English, with the ability to articulate complex technical concepts to diverse audiences.",
+    "Leadership mindset: ability to influence without authority, drive consensus, and mentor across all experience levels."
+   ],
+   "non_negotiables": [
+    "Minimum 7 years of full‑stack software engineering experience with at least 3 years focused on building and operating cloud‑native micro‑services at scale.",
+    "Demonstrated production experience with Java/Kotlin (or Go/Scala) and Kubernetes on a public cloud provider (AWS, GCP, or Azure).",
+    "Fluency in both French and English (written and spoken) to effectively collaborate with local and global teams.",
+    "Active security clearance or eligibility to obtain a French government security clearance if required for handling GDPR‑sensitive data."
+   ]
+  }
+ },
+ {
+  "id": "6b2c11ceb9b6e971717b3cca",
+  "title": "Mid Java Developer",
+  "level": "Mid",
+  "years_of_experience": "3-6",
+  "location": "Any",
+  "business_unit": "Engineering",
+  "published_at": null,
+  "jd": {
+   "purpose": "The Mid-Level Java Developer will serve as a key contributor within the Engineering department, driving the design, implementation, and optimization of scalable backend services. This role partners closely with product managers, UX designers, and senior engineers to translate business requirements into high‑quality, maintainable code. You will champion best practices in software development, performance tuning, and continuous delivery to ensure robust, reliable applications. By mentoring junior team members and participating in architectural discussions, you will help shape the technical roadmap and elevate the engineering culture across the organization.",
+   "education": [
+    "Bachelor’s degree in Computer Science, Software Engineering, or a closely related technical field.",
+    "Master’s degree in a relevant discipline is a strong differentiator.",
+    "Formal coursework or certifications in Object‑Oriented Programming, Data Structures, and Algorithms.",
+    "Completed training or certification in Java SE (e.g., Oracle Certified Professional, Java SE 11 Developer)."
+   ],
+   "experience": [
+    "Minimum of 3 years of professional experience developing enterprise‑grade Java applications.",
+    "Hands‑on experience building RESTful APIs using Spring Boot, Spring MVC, or similar frameworks.",
+    "Proven track record of working with relational databases (PostgreSQL, MySQL, Oracle) and writing optimized SQL queries.",
+    "Exposure to containerization technologies such as Docker and orchestration platforms like Kubernetes.",
+    "Experience implementing CI/CD pipelines using tools such as Jenkins, GitHub Actions, or GitLab CI.",
+    "Demonstrated ability to debug and resolve performance bottlenecks in high‑traffic production environments."
+   ],
+   "responsibilities": [
+    "Design, develop, test, and deploy high‑performance Java services that meet functional and non‑functional requirements.",
+    "Collaborate with cross‑functional teams to refine user stories, define acceptance criteria, and estimate effort.",
+    "Write clean, modular, and well‑documented code following industry‑standard design patterns and coding guidelines.",
+    "Participate in code reviews, providing constructive feedback and ensuring adherence to quality standards.",
+    "Implement automated unit, integration, and contract tests to achieve robust test coverage.",
+    "Monitor application health in production, proactively identifying and addressing reliability or latency issues.",
+    "Contribute to the evolution of the architecture by evaluating new technologies and proposing improvements.",
+    "Mentor junior developers through pair‑programming, knowledge‑sharing sessions, and technical workshops.",
+    "Maintain and enhance existing codebases, refactoring legacy components to improve maintainability.",
+    "Document technical decisions, API specifications, and operational runbooks for knowledge transfer."
+   ],
+   "skills": [
+    "Java 11+ (core language features, concurrency, and JVM tuning).",
+    "Spring Framework ecosystem (Spring Boot, Spring Data, Spring Security).",
+    "RESTful API design and implementation (JSON, OpenAPI/Swagger).",
+    "SQL proficiency with PostgreSQL, MySQL, or Oracle; experience with JPA/Hibernate.",
+    "Version control using Git (branching strategies, pull‑request workflows).",
+    "Containerization (Docker) and orchestration (Kubernetes) fundamentals.",
+    "CI/CD pipeline configuration (Jenkins, GitHub Actions, GitLab CI).",
+    "Testing frameworks such as JUnit 5, Mockito, and Testcontainers.",
+    "Agile methodologies (Scrum/Kanban) and collaboration tools (Jira, Confluence).",
+    "Strong problem‑solving abilities and analytical mindset.",
+    "Effective communication skills, both written and verbal, for cross‑team interaction."
+   ],
+   "non_negotiables": [
+    "Minimum of 3 years of hands‑on professional Java development experience, with at least 2 years focused on Spring Boot.",
+    "Bachelor’s degree in Computer Science, Software Engineering, or an equivalent technical discipline.",
+    "Demonstrated proficiency in designing and consuming RESTful APIs and working with relational databases (SQL).",
+    "Active security clearance or ability to obtain a standard U.S. government baseline clearance (if required by the project)."
+   ]
+  }
+ }
+]

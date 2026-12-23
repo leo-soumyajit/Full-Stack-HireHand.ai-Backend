@@ -7,6 +7,7 @@ from pydantic import BaseModel
 import io
 import base64
 import os
+import re
 from datetime import datetime, timezone
 
 import cloudinary
@@ -106,6 +107,11 @@ async def upload_resume(payload: ResumeUploadRequest, seeker: dict = Depends(get
         extracted = await extract_profile_from_resume(resume_text) or {}
     except Exception as e:
         print(f"⚠️ [seeker_profile] resume parse failed: {e}")
+
+    # Parsers like to count college years; without a job or a stated figure, it's zero.
+    if extracted and not extracted.get("work_experience") \
+            and not re.search(r"\d\+?\s*(?:years?|yrs?)[^.\n]{0,40}experience", resume_text, re.I):
+        extracted["total_experience_years"] = 0
 
     # Store the PDF on Cloudinary (raw)
     resume_url = None

@@ -24,6 +24,22 @@ def _generate_req_id() -> str:
     return f"REQ-{year}-{suffix}"
 
 
+def _title_with_level(level: str, title: str) -> str:
+    title = " ".join(title.split())
+    return title if title.lower().startswith(f"{level} ".lower()) else f"{level} {title}".strip()
+
+
+async def _refresh_job_embedding(doc: dict) -> None:
+    """Best-effort. Clears the old vector first so a stale one is never used."""
+    vec = None
+    if doc.get("is_published") and doc.get("jd") and embeddings_enabled():
+        vec = await embed_text(job_to_text(doc, doc["jd"]))
+    await positions_collection.update_one(
+        {"_id": doc["_id"]},
+        {"$set": {"jd_embedding": vec}} if vec else {"$unset": {"jd_embedding": ""}},
+    )
+
+
 def _doc_to_response(doc: dict) -> PositionResponse:
     return PositionResponse(
         id=str(doc["_id"]),
@@ -95,7 +111,7 @@ async def create_position(
     doc = {
         "user_id": current_user["id"],
         "req_id": _generate_req_id(),
-        "title": f"{body.level} {body.title}".strip(),
+        "title": _title_with_level(body.level, body.title),
         "business_unit": body.business_unit or "General",
         "location": body.location or "Remote",
         "level": body.level,
@@ -126,8 +142,7 @@ async def set_position_publish(
     body: PositionPublishUpdate,
     current_user: dict = Depends(get_current_user),
 ):
-    """Publish/unpublish a position to the public job board.
-    Publishing requires a saved JD and pre-computes its embedding for recommendations."""
+    """Publish/unpublish a position to the public job board. Publishing requires a saved JD."""
     try:
         oid = ObjectId(position_id)
     except Exception:
@@ -145,17 +160,10 @@ async def set_position_publish(
         if not jd:
             raise HTTPException(status_code=400, detail="Add a JD before publishing this job.")
         update["published_at"] = doc.get("published_at") or now
-        # Pre-compute JD embedding for recommendations (best-effort)
-        if embeddings_enabled():
-            try:
-                vec = await embed_text(job_to_text(doc, jd))
-                if vec:
-                    update["jd_embedding"] = vec
-            except Exception as e:
-                print(f"⚠️ [positions] JD embedding failed: {e}")
 
     await positions_collection.update_one({"_id": oid}, {"$set": update})
     doc.update(update)
+    await _refresh_job_embedding(doc)
     return _doc_to_response(doc)
 
 
@@ -177,6 +185,7 @@ async def update_position(
     )
     if not result:
         raise HTTPException(status_code=404, detail="Position not found")
+    await _refresh_job_embedding(result)
     return _doc_to_response(result)
 
 
@@ -207,7 +216,8 @@ async def save_position_jd(
     body: PositionJDUpdate,
     current_user: dict = Depends(get_current_user)
 ):
-    """Save or update the JD for a position (with versioning)."""
+    """Save or update the JD for a position (with versioning).
+    The first JD puts the job on the board, unless HR has already chosen otherwise."""
     oid = _validate_oid(position_id)
     now = datetime.now(timezone.utc).isoformat()
     new_version = {"version": body.version, "jd": body.jd.model_dump(), "createdAt": now}
@@ -222,6 +232,11 @@ async def save_position_jd(
     )
     if not result:
         raise HTTPException(status_code=404, detail="Position not found")
+    if result.get("is_published") is None:
+        publish = {"is_published": True, "published_at": now}
+        await positions_collection.update_one({"_id": oid}, {"$set": publish})
+        result.update(publish)
+    await _refresh_job_embedding(result)
     return _doc_to_response(result)
 
 

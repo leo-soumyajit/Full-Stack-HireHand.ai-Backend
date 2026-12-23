@@ -146,6 +146,7 @@ class JobPublicResponse(BaseModel):
     purpose: str = ""
     responsibilities: List[str] = []
     skills: List[str] = []
+    key_skills: List[str] = []
     education: List[str] = []
     experience: List[str] = []
     published_at: Optional[str] = None
@@ -172,7 +173,8 @@ class MatchBreakdown(BaseModel):
 # ── Recommendations ─────────────────────────────────────────────────
 class RecommendationItem(BaseModel):
     job: JobPublicResponse
-    match_percent: int
+    match_percent: int  # ordering only, not shown to candidates
+    fit: str = "good"   # "strong" | "good"
     matched_skills: List[str] = []
     missing_skills: List[str] = []
     reason: Optional[str] = None
