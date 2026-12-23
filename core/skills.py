@@ -139,7 +139,7 @@ Penetration Testing | pentesting, ethical hacking, vulnerability assessment, bur
 Cybersecurity | cyber security, information security, network security, siem | security
 Embedded Systems | embedded c, firmware, rtos, microcontrollers, arduino | embedded
 
-UI/UX Design | ui design, ux design, ui/ux, user experience design, wireframing, prototyping, user research | design
+UI/UX Design | ui design, ux design, ui/ux, user experience design, wireframing, ui prototyping, user research | design
 Figma | | design
 Adobe XD | | design
 Photoshop | adobe photoshop | graphic
@@ -245,8 +245,22 @@ _IMPLIES: Dict[str, List[str]] = {
     "Scikit-learn": ["Machine Learning", "Python"], "Deep Learning": ["Machine Learning"],
     "NLP": ["Machine Learning"], "Computer Vision": ["Machine Learning"], "Pandas": ["Python", "Data Analysis"],
     "NumPy": ["Python"], "Power BI": ["Data Visualization"], "Tableau": ["Data Visualization"],
+    "SolidWorks": ["Mechanical Design"], "CATIA": ["Mechanical Design"], "Creo": ["Mechanical Design"],
     "Looker": ["Data Visualization"], "Figma": ["UI/UX Design"], "Adobe XD": ["UI/UX Design"],
 }
+
+# Tools that count for each other when a JD says "or equivalent" / "or similar".
+_EQUIVALENTS: List[Set[str]] = [
+    {"SolidWorks", "CATIA", "Creo"}, {"STAAD Pro", "Revit"},
+    {"React", "Angular", "Vue.js", "Svelte"}, {"PostgreSQL", "MySQL", "Oracle", "SQL Server"},
+    {"AWS", "Azure", "Google Cloud"}, {"Power BI", "Tableau", "Looker"}, {"TensorFlow", "PyTorch"},
+    {"Apache Kafka", "RabbitMQ"}, {"Ansible", "Chef", "Puppet"}, {"Figma", "Adobe XD"},
+]
+
+
+def equivalents(skill: str) -> Set[str]:
+    return next((g for g in _EQUIVALENTS if skill in g), {skill})
+
 
 SKILL_FAMILIES: Dict[str, FrozenSet[str]] = {}
 _ALIAS: Dict[str, str] = {}

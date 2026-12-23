@@ -51,7 +51,7 @@ RIYA = person(["React", "TypeScript", "Next.js", "Tailwind CSS", "JavaScript", "
               headline="Frontend Engineer • React & TypeScript", current_role="Frontend Engineer")
 ARJUN = person(["Python", "FastAPI", "MongoDB", "Docker", "AWS", "REST APIs"], 3, current_role="Backend Developer")
 
-NON_TECH = {"Senior Product Manager", "Mid Project Manager", *(j["title"] for j in OTHER)}
+NON_TECH = {"Mid Mechanical Engineer", "Senior Product Manager", "Mid Project Manager", *(j["title"] for j in OTHER)}
 
 
 def test_java_developer_gets_java_jobs_first():
@@ -102,7 +102,7 @@ def test_python_backend_developer():
 def test_other_professions_see_only_their_field(skills, title):
     f = feed(person(skills, 1))
     assert title in f
-    assert not set(f) - {title, "Mechanical Design Engineer", "Civil Site Engineer"}, f
+    assert not set(f) - {title, "Mechanical Design Engineer", "Mid Mechanical Engineer", "Civil Site Engineer"}, f
 
 
 def test_declared_mechanical_engineer_with_python_sees_no_software():
@@ -181,3 +181,17 @@ def test_board_search(word, text, hit):
     pytest.importorskip("motor")
     from routers.jobs_public import _word_pattern
     assert bool(re.search(_word_pattern(word), text, re.I)) == hit
+
+
+@pytest.mark.parametrize("skills, years, shown", [
+    (["CATIA", "GD&T", "Manufacturing"], 4, True), (["AutoCAD", "SolidWorks", "ANSYS"], 3, True),
+    (["Creo", "ANSYS"], 5, True), (["SolidWorks", "ANSYS"], 0, False), (["STAAD Pro", "Revit"], 4, False),
+])
+def test_mechanical_job_accepts_equivalent_tools(skills, years, shown):
+    assert ("Mid Mechanical Engineer" in feed(person(skills, years))) == shown
+
+
+def test_equivalent_only_when_the_jd_says_so():
+    strict, loose = job("React Developer", ["React"]), job("Frontend Developer", ["React or similar", "HTML"])
+    angular = person(["Angular"], 3)
+    assert feed(angular, [strict, loose]) == ["Frontend Developer"]

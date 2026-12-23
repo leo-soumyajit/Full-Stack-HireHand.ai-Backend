@@ -18,7 +18,7 @@ from typing import Dict, List, NamedTuple, Optional, Set, Tuple
 from core.embeddings import cosine_similarity
 from core.skills import (
     COMMON_SKILLS, SKILL_FAMILIES, TECH, affinity, canonical_skill, clean_text,
-    degree_family, expand_skills, families_from_skills, find_skills, title_family,
+    degree_family, equivalents, expand_skills, families_from_skills, find_skills, title_family,
 )
 
 # ── Ranking weights (sum to 1.0) ────────────────────────────────────
@@ -42,6 +42,7 @@ _LEVEL_YEARS = {"junior": (0, 2), "mid": (2, 5), "senior": (5, 10), "executive":
 
 _ANY_OF_CUE = re.compile(
     r"\bsuch as\b|\blike\b|\be\.?g\b\.?|\bincluding\b|\bsimilar\b|\bat least one\b|\betc\b|\bpreferably\b|\(", re.I)
+_OR_SIMILAR = re.compile(r"\b(?:equivalent|similar|comparable)\b", re.I)
 _OR = re.compile(r"\bor\b", re.I)
 _AT_LEAST_ONE = re.compile(r"\bat least one\b|\bone or more\b|\bany of\b", re.I)
 
@@ -50,9 +51,13 @@ class Requirement(NamedTuple):
     skills: Tuple[str, ...]
     any_of: bool
     weight: float
+    or_similar: bool = False
+
+    def has(self, skill: str, have: Set[str]) -> bool:
+        return skill in have or (self.or_similar and bool(equivalents(skill) & have))
 
     def met(self, have: Set[str]) -> float:
-        hits = sum(s in have for s in self.skills)
+        hits = sum(self.has(s, have) for s in self.skills)
         return float(hits > 0) if self.any_of else hits / len(self.skills)
 
 
@@ -75,7 +80,8 @@ def _line_requirements(line: str, family: Optional[str], boost: float = 1.0) -> 
     out = []
     for skills, any_of in segs:
         core = any(_is_core(s, family) for s in skills)
-        out.append(Requirement(skills, any_of, boost * (1.0 if core else 0.3) / len(segs)))
+        out.append(Requirement(skills, any_of, boost * (1.0 if core else 0.3) / len(segs),
+                               bool(_OR_SIMILAR.search(line))))
     return out
 
 
@@ -323,8 +329,8 @@ def _skill_lists(job: dict, have: Set[str]) -> Tuple[List[str], List[str]]:
         hits = [s for s in r.skills if s in have]
         matched += hits
         if not r.any_of:
-            missing += [s for s in r.skills if s not in have]
-        elif not hits and not set(r.skills) & set(missing):
+            missing += [s for s in r.skills if not r.has(s, have)]
+        elif not r.met(have) and not set(r.skills) & set(missing):
             # "SQL with PostgreSQL or MySQL" is simply a missing SQL
             general = [s for s in r.skills if all(s in expand_skills([o]) for o in r.skills)]
             missing.append(general[0] if general else " / ".join(r.skills[:3]))

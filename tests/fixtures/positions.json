@@ -1160,5 +1160,61 @@
     "Active security clearance or ability to obtain a standard U.S. government baseline clearance (if required by the project)."
    ]
   }
+ },
+ {
+  "id": "6b2c30041eb7611a91517062",
+  "title": "Mid Mechanical Engineer",
+  "level": "Mid",
+  "years_of_experience": "3.5",
+  "location": "San Diego",
+  "business_unit": "Engineer",
+  "published_at": "2026-12-23T20:33:11.696813+00:00",
+  "jd": {
+   "purpose": "The Mid‑Level Mechanical Engineer will be a pivotal contributor to our high‑performance engineering team in San Diego, driving the design, analysis, and validation of cutting‑edge mechanical systems for next‑generation consumer electronics. In this role, you will collaborate cross‑functionally with product management, electrical engineers, and manufacturing partners to translate market requirements into robust, manufacturable hardware solutions. You will own the end‑to‑end development lifecycle—from concept sketches through detailed CAD models, simulation, prototyping, and production release—while ensuring compliance with safety, reliability, and cost targets. Your expertise will directly influence product performance, time‑to‑market, and the overall engineering excellence that defines our brand.",
+   "education": [
+    "Bachelor of Science in Mechanical Engineering from an ABET‑accredited program (minimum requirement).",
+    "Master’s degree in Mechanical Engineering or related discipline is strongly preferred.",
+    "Professional Engineer (PE) licensure or eligibility to obtain within 12 months of hire.",
+    "Formal coursework or certifications in Finite Element Analysis, GD&T, and Design for Manufacturing."
+   ],
+   "experience": [
+    "5+ years of hands‑on mechanical design experience in the consumer electronics or high‑tech hardware industry.",
+    "Demonstrated track record of delivering at least three products from concept through mass production.",
+    "Proficiency in 3D CAD modeling (SolidWorks, Creo, or CATIA) with a portfolio of complex assemblies.",
+    "Experience performing structural, thermal, and vibration analyses using FEA tools (ANSYS, Nastran, or equivalent).",
+    "Hands‑on involvement in rapid prototyping, DFM/DFA, and tooling design for injection molding and sheet metal fabrication.",
+    "Project leadership experience coordinating multidisciplinary teams, managing schedules, and controlling budgets.",
+    "Exposure to regulatory compliance standards such as IEC, UL, or ISO 9001 in product development."
+   ],
+   "responsibilities": [
+    "Develop detailed 3D models and 2D engineering drawings that meet GD&T standards and internal design guidelines.",
+    "Perform and interpret finite element analyses to validate structural integrity, thermal performance, and vibration characteristics.",
+    "Lead design reviews with cross‑functional stakeholders, incorporating feedback to refine concepts and mitigate risk.",
+    "Create and manage Bills of Materials (BOMs) and ensure accurate documentation throughout the product lifecycle.",
+    "Partner with manufacturing engineering to design tooling, fixtures, and assembly processes that optimize yield and reduce cost.",
+    "Conduct prototype build‑outs, bench testing, and failure analysis, iterating designs based on empirical data.",
+    "Develop and maintain comprehensive test plans, validation reports, and compliance documentation for regulatory approval.",
+    "Drive continuous improvement initiatives by applying lean engineering principles and root‑cause analysis techniques.",
+    "Mentor junior engineers and interns, fostering a culture of technical excellence and knowledge sharing.",
+    "Maintain up‑to‑date awareness of emerging technologies, materials, and industry best practices to influence future product roadmaps."
+   ],
+   "skills": [
+    "Advanced proficiency in SolidWorks, Creo, or CATIA for complex assemblies.",
+    "Expertise in Finite Element Analysis (ANSYS, Nastran, or similar).",
+    "Strong grasp of GD&T, tolerance analysis, and DFM/DFA methodologies.",
+    "Hands‑on experience with rapid prototyping techniques (3D printing, CNC machining).",
+    "Knowledge of material properties, selection, and failure modes for polymers, metals, and composites.",
+    "Project management skills with familiarity of Agile or Stage‑Gate processes.",
+    "Excellent analytical and problem‑solving abilities with data‑driven decision making.",
+    "Effective verbal and written communication for technical presentations and documentation.",
+    "Collaboration and stakeholder management across multidisciplinary teams.",
+    "Proficiency in Microsoft Office Suite, especially Excel for data analysis and reporting.",
+    "Ability to thrive in a fast‑paced environment while maintaining meticulous attention to detail."
+   ],
+   "non_negotiables": [
+    "Minimum 5 years of proven mechanical design experience in consumer electronics or a comparable high‑tech hardware domain.",
+    "Demonstrated mastery of SolidWorks (or equivalent) and Finite Element Analysis tools with a portfolio of shipped products."
+   ]
+  }
  }
 ]
